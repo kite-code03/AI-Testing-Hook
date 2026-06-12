@@ -1,0 +1,8 @@
+{
+  "name": "git",
+  "version": "1.0",
+  "contractVersion": "1.0",
+  "entrypoint": "./connector.mjs",
+  "gateEnv": "GIT_REPO_URL",
+  "description": "Clone a git repo (any host) → codebase pointer + commit/repo metadata"
+}

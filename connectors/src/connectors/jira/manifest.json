@@ -1,0 +1,8 @@
+{
+  "name": "jira",
+  "version": "1.0",
+  "contractVersion": "1.0",
+  "entrypoint": "./connector.mjs",
+  "gateEnv": "JIRA_BASE_URL",
+  "description": "Pull Jira issues + acceptance criteria for a JQL scope → issues.json"
+}

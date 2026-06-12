@@ -1,0 +1,12 @@
+{
+  "name": "testing-hook-connectors",
+  "version": "1.0.0",
+  "description": "Standalone, zero-dependency connectors (git/jira/confluence) for the AI Testing Hook. Built and tested in isolation, dropped into the hook by folder copy.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "list": "node src/cli.mjs list",
+    "test": "node --test"
+  }
+}

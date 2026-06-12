@@ -1,0 +1,8 @@
+{
+  "name": "confluence",
+  "version": "1.0",
+  "contractVersion": "1.0",
+  "entrypoint": "./connector.mjs",
+  "gateEnv": "CONFLUENCE_BASE_URL",
+  "description": "Pull Confluence pages (body + metadata) for a space → pages.json"
+}
